@@ -1,0 +1,843 @@
+[
+  {
+    "title": "胸主导 + 中上背",
+    "note": "力量约 55 分钟 + 坡走 30 分钟",
+    "rows": [
+      {
+        "name": "跑步机轻松走",
+        "t": "有氧",
+        "unit": "分钟",
+        "sets": [
+          3,
+          3
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          8,
+          12
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [],
+        "enabled": false,
+        "device": "跑步机",
+        "level": null,
+        "memo": "",
+        "id": "0-0"
+      },
+      {
+        "name": "平板卧推",
+        "t": "力量",
+        "unit": "组",
+        "sets": [
+          3,
+          3
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          8,
+          12
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [
+          {
+            "load": "轻重量",
+            "count": [
+              10,
+              10
+            ],
+            "side": false
+          },
+          {
+            "load": "中等重量",
+            "count": [
+              5,
+              6
+            ],
+            "side": false
+          }
+        ],
+        "enabled": true,
+        "device": "自由有氧",
+        "level": null,
+        "memo": "",
+        "id": "0-1"
+      },
+      {
+        "name": "胸托划船",
+        "t": "力量",
+        "unit": "组",
+        "sets": [
+          3,
+          3
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          8,
+          12
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [
+          {
+            "load": "轻重量",
+            "count": [
+              8,
+              8
+            ],
+            "side": false
+          }
+        ],
+        "enabled": true,
+        "device": "自由有氧",
+        "level": null,
+        "memo": "",
+        "id": "0-2"
+      },
+      {
+        "name": "低角度上斜推胸",
+        "t": "力量",
+        "unit": "组",
+        "sets": [
+          2,
+          2
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          10,
+          15
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [
+          {
+            "load": "很轻重量",
+            "count": [
+              5,
+              8
+            ],
+            "side": false
+          }
+        ],
+        "enabled": true,
+        "device": "自由有氧",
+        "level": null,
+        "memo": "",
+        "id": "0-3"
+      },
+      {
+        "name": "高位下拉",
+        "t": "力量",
+        "unit": "组",
+        "sets": [
+          2,
+          2
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          8,
+          12
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [
+          {
+            "load": "轻重量",
+            "count": [
+              5,
+              8
+            ],
+            "side": false
+          }
+        ],
+        "enabled": true,
+        "device": "自由有氧",
+        "level": null,
+        "memo": "",
+        "id": "0-4"
+      },
+      {
+        "name": "侧平举",
+        "t": "力量",
+        "unit": "组",
+        "sets": [
+          3,
+          3
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          12,
+          20
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [],
+        "enabled": false,
+        "device": "自由有氧",
+        "level": null,
+        "memo": "",
+        "id": "0-5"
+      },
+      {
+        "name": "三头下压",
+        "t": "力量",
+        "unit": "组",
+        "sets": [
+          2,
+          2
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          10,
+          15
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [],
+        "enabled": false,
+        "device": "自由有氧",
+        "level": null,
+        "memo": "",
+        "id": "0-6"
+      },
+      {
+        "name": "坡走",
+        "t": "有氧",
+        "unit": "分钟",
+        "sets": [
+          3,
+          3
+        ],
+        "minutes": [
+          30,
+          30
+        ],
+        "reps": [
+          8,
+          12
+        ],
+        "side": false,
+        "grade": 20,
+        "speed": 3.5,
+        "warm": [],
+        "enabled": false,
+        "device": "跑步机",
+        "level": null,
+        "memo": "",
+        "id": "0-7"
+      }
+    ],
+    "tags": [
+      "胸",
+      "中上背"
+    ]
+  },
+  {
+    "title": "腿 + 后侧链 + 核心",
+    "note": "坡走 20–30 分钟",
+    "rows": [
+      {
+        "name": "轻松走 / 单车",
+        "t": "有氧",
+        "unit": "分钟",
+        "sets": [
+          3,
+          3
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          8,
+          12
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [],
+        "enabled": false,
+        "device": "自由有氧",
+        "level": null,
+        "memo": "",
+        "id": "1-0"
+      },
+      {
+        "name": "保加利亚分腿蹲",
+        "t": "力量",
+        "unit": "组",
+        "sets": [
+          3,
+          3
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          8,
+          12
+        ],
+        "side": true,
+        "grade": null,
+        "speed": null,
+        "warm": [
+          {
+            "load": "自重",
+            "count": [
+              8,
+              8
+            ],
+            "side": true
+          },
+          {
+            "load": "轻哑铃",
+            "count": [
+              5,
+              5
+            ],
+            "side": true
+          }
+        ],
+        "enabled": true,
+        "device": "自由有氧",
+        "level": null,
+        "memo": "",
+        "id": "1-1"
+      },
+      {
+        "name": "腿弯举",
+        "t": "力量",
+        "unit": "组",
+        "sets": [
+          3,
+          3
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          10,
+          15
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [
+          {
+            "load": "第一组轻重量",
+            "count": [
+              8,
+              8
+            ],
+            "side": false
+          }
+        ],
+        "enabled": true,
+        "device": "自由有氧",
+        "level": null,
+        "memo": "",
+        "id": "1-2"
+      },
+      {
+        "name": "腿屈伸",
+        "t": "力量",
+        "unit": "组",
+        "sets": [
+          3,
+          3
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          10,
+          15
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [
+          {
+            "load": "第一组轻重量",
+            "count": [
+              5,
+              8
+            ],
+            "side": false
+          }
+        ],
+        "enabled": true,
+        "device": "自由有氧",
+        "level": null,
+        "memo": "",
+        "id": "1-3"
+      },
+      {
+        "name": "腿举 / 哈克深蹲",
+        "t": "力量",
+        "unit": "组",
+        "sets": [
+          2,
+          2
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          8,
+          12
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [
+          {
+            "load": "轻重量",
+            "count": [
+              8,
+              8
+            ],
+            "side": false
+          }
+        ],
+        "enabled": true,
+        "device": "自由有氧",
+        "level": null,
+        "memo": "",
+        "id": "1-4"
+      },
+      {
+        "name": "提踵",
+        "t": "力量",
+        "unit": "组",
+        "sets": [
+          3,
+          3
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          10,
+          15
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [],
+        "enabled": false,
+        "device": "自由有氧",
+        "level": null,
+        "memo": "",
+        "id": "1-5"
+      },
+      {
+        "name": "挺身",
+        "t": "力量",
+        "unit": "组",
+        "sets": [
+          1,
+          2
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          10,
+          15
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [
+          {
+            "load": "自重轻做",
+            "count": [
+              5,
+              5
+            ],
+            "side": false
+          }
+        ],
+        "enabled": true,
+        "device": "自由有氧",
+        "level": null,
+        "memo": "",
+        "id": "1-6"
+      },
+      {
+        "name": "死虫 / Pallof Press",
+        "t": "力量",
+        "unit": "组",
+        "sets": [
+          2,
+          2
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          8,
+          15
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [],
+        "enabled": false,
+        "device": "自由有氧",
+        "level": null,
+        "memo": "",
+        "id": "1-7"
+      },
+      {
+        "name": "坡走",
+        "t": "有氧",
+        "unit": "分钟",
+        "sets": [
+          3,
+          3
+        ],
+        "minutes": [
+          20,
+          30
+        ],
+        "reps": [
+          8,
+          12
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [],
+        "enabled": false,
+        "device": "跑步机",
+        "level": null,
+        "memo": "",
+        "id": "1-8"
+      }
+    ],
+    "tags": [
+      "腿",
+      "臀",
+      "核心"
+    ]
+  },
+  {
+    "title": "背主导 + 胸 + 肩",
+    "note": "主要练背日",
+    "rows": [
+      {
+        "name": "轻松走",
+        "t": "有氧",
+        "unit": "分钟",
+        "sets": [
+          3,
+          3
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          8,
+          12
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [],
+        "enabled": false,
+        "device": "自由有氧",
+        "level": null,
+        "memo": "",
+        "id": "2-0"
+      },
+      {
+        "name": "辅助引体向上",
+        "t": "力量",
+        "unit": "组",
+        "sets": [
+          3,
+          3
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          6,
+          10
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [
+          {
+            "load": "高辅助重量",
+            "count": [
+              5,
+              8
+            ],
+            "side": false
+          }
+        ],
+        "enabled": true,
+        "device": "自由有氧",
+        "level": null,
+        "memo": "",
+        "id": "2-1"
+      },
+      {
+        "name": "坐姿划船",
+        "t": "力量",
+        "unit": "组",
+        "sets": [
+          3,
+          3
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          8,
+          12
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [
+          {
+            "load": "轻重量",
+            "count": [
+              8,
+              8
+            ],
+            "side": false
+          }
+        ],
+        "enabled": true,
+        "device": "自由有氧",
+        "level": null,
+        "memo": "",
+        "id": "2-2"
+      },
+      {
+        "name": "左右高位独立臂下拉 / 高位划船器械",
+        "t": "力量",
+        "unit": "组",
+        "sets": [
+          2,
+          2
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          10,
+          15
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [
+          {
+            "load": "轻重量",
+            "count": [
+              5,
+              5
+            ],
+            "side": false
+          }
+        ],
+        "enabled": true,
+        "device": "自由有氧",
+        "level": null,
+        "memo": "",
+        "id": "2-3"
+      },
+      {
+        "name": "轻器械推胸",
+        "t": "力量",
+        "unit": "组",
+        "sets": [
+          2,
+          2
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          10,
+          12
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [
+          {
+            "load": "轻重量",
+            "count": [
+              5,
+              5
+            ],
+            "side": false
+          }
+        ],
+        "enabled": true,
+        "device": "自由有氧",
+        "level": null,
+        "memo": "",
+        "id": "2-4"
+      },
+      {
+        "name": "反向蝴蝶机",
+        "t": "力量",
+        "unit": "组",
+        "sets": [
+          2,
+          2
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          12,
+          20
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [],
+        "enabled": false,
+        "device": "自由有氧",
+        "level": null,
+        "memo": "",
+        "id": "2-5"
+      },
+      {
+        "name": "侧平举",
+        "t": "力量",
+        "unit": "组",
+        "sets": [
+          2,
+          2
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          12,
+          20
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [],
+        "enabled": false,
+        "device": "自由有氧",
+        "level": null,
+        "memo": "",
+        "id": "2-6"
+      },
+      {
+        "name": "二头弯举",
+        "t": "力量",
+        "unit": "组",
+        "sets": [
+          2,
+          2
+        ],
+        "minutes": [
+          5,
+          5
+        ],
+        "reps": [
+          10,
+          15
+        ],
+        "side": false,
+        "grade": null,
+        "speed": null,
+        "warm": [],
+        "enabled": false,
+        "device": "自由有氧",
+        "level": null,
+        "memo": "",
+        "id": "2-7"
+      },
+      {
+        "name": "坡走",
+        "t": "有氧",
+        "unit": "分钟",
+        "sets": [
+          3,
+          3
+        ],
+        "minutes": [
+          30,
+          30
+        ],
+        "reps": [
+          8,
+          12
+        ],
+        "side": false,
+        "grade": 20,
+        "speed": 3.5,
+        "warm": [],
+        "enabled": false,
+        "device": "跑步机",
+        "level": null,
+        "memo": "",
+        "id": "2-8"
+      }
+    ],
+    "tags": [
+      "背",
+      "胸",
+      "肩"
+    ]
+  }
+]

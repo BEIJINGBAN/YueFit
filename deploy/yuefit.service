@@ -1,0 +1,11 @@
+[Unit]
+Description=YueFit training plan
+
+[Service]
+WorkingDirectory=/srv/agent/yuefit
+ExecStart=/srv/agent/yuefit/bin/yuefit -listen 127.0.0.1:8787
+Restart=on-failure
+UMask=0077
+
+[Install]
+WantedBy=default.target

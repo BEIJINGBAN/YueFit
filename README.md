@@ -29,4 +29,10 @@ go build -o yuefit.exe .
 - smoke.py 使用 Python 标准库，在临时工作目录测试服务。原脚本按 Linux 可执行文件名查找 yuefit，Windows 使用前需适配为 yuefit.exe。
 - data/plan.json 为实际计划，data/plan.bak.json 保留上次写入前的版本。data/auth.json 为认证数据。备份需另行保管，勿公开 data/。
 
-Linux 构建时可用 CGO_ENABLED=0 编译相应架构的独立二进制，目标机器无需安装 Go。公网访问计划使用现有 Nginx Proxy Manager 反代至 Go 服务根路径。若代理运行在 Docker 内，需确认网络可达性，容器回环地址不能代指宿主机。当前不执行生产部署。
+## Linux 构建与服务配置
+
+在 Windows PowerShell 执行 `.\deploy\build.ps1`，生成项目根目录的 Linux amd64 独立二进制 `yuefit`；目标机器无需安装 Go。脚本不会覆盖已有输出，可使用 `-OutputPath` 指定其他路径，并在结束后恢复原来的 Go 环境变量。
+
+`deploy/yuefit.service` 是供 agent-ops 使用的用户级 systemd 单元，工作目录为 `/srv/agent/yuefit`，程序路径为 `/srv/agent/yuefit/bin/yuefit`，只监听本机 `127.0.0.1:8787`。首次对外开放前需设置管理员密码；升级时保留运行目录中的 `data/`。单元尚未在服务器安装或实测。
+
+公网访问计划使用现有 Nginx Proxy Manager 反代至 Go 服务根路径。若代理运行在 Docker 内，需确认网络可达性和访问限制，容器回环地址不能代指宿主机。当前不执行生产部署。

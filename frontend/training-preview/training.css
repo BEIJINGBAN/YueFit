@@ -1,0 +1,6 @@
+#body { touch-action: pan-y pinch-zoom }
+#workbar:not(:empty) { display:flex; align-items:center; gap:8px; margin:10px 0; font-size:14px }
+#workbar button, #warmGroup { min-height:40px; padding:7px 12px; font-size:14px }
+#elapsed { color:#c3fa16; font-variant-numeric:tabular-nums; margin-right:auto }
+#warmGroup { display:block; width:100%; color:#ffc370; background:#362916; border-radius:18px; margin:10px 0 }
+#warmGroup[aria-pressed=true] { background:#ffc370; color:#211809 }

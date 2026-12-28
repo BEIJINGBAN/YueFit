@@ -12,6 +12,20 @@ def page(production=True):
     html = (ROOT / 'web/index.html').read_text(encoding='utf8')
     anchor = '\nrefresh()\n'
     assert html.count(anchor) == 1
+    for old,new in [("case 'left':pos--;stop();","case 'left':pos--;"),
+                    ("case 'right':stop();","case 'right':"),
+                    ("pos=+d.jump;stop()", "pos=+d.jump")]:
+        assert html.count(old)==1
+        html=html.replace(old,new)
+    # Keep adjacent slides read-only. Only session() may persist the active position.
+    session_start = html.index(' const r=rowsNow[pos],count=', html.index('function session()'))
+    html = html[:session_start] + ' return sessionHTML(pos)\n}\nfunction sessionHTML(pos){\n' + html[session_start:]
+    start = html.index("let html='<div class=hero>")
+    end = html.index("$('body').innerHTML=html+'</article>'", start)
+    listing = html[start:end]
+    html = (html[:start] + "$('body').innerHTML=listHTML(j,rest,live)\n}\n"
+            + "function listHTML(j,rest,live){\nconst [title,note,rows]=c.plans[j]\n"
+            + listing + "return html+'</article>'" + html[end+len("$('body').innerHTML=html+'</article>'"):])
     script = (HERE / 'training.js').read_text(encoding='utf8')
     css = (HERE / 'training.css').read_text(encoding='utf8')
     if not production:

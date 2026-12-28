@@ -1,6 +1,52 @@
-#body { touch-action: pan-y pinch-zoom }
-#workbar:not(:empty) { display:flex; align-items:center; gap:8px; margin:10px 0; font-size:14px }
-#workbar button, #warmGroup { min-height:40px; padding:7px 12px; font-size:14px }
-#elapsed { color:#c3fa16; font-variant-numeric:tabular-nums; margin-right:auto }
-#warmGroup { display:block; width:100%; color:#ffc370; background:#362916; border-radius:18px; margin:10px 0 }
-#warmGroup[aria-pressed=true] { background:#ffc370; color:#211809 }
+main{overflow-x:clip}
+#body{position:relative;touch-action:pan-y pinch-zoom;animation:none}
+.neighbor{position:absolute;inset:0 0 auto;pointer-events:none}
+#workbar:not(:empty){display:flex;justify-content:space-between;align-items:center;padding:10px 2px 12px;border-bottom:1px solid #373a38;margin-bottom:12px}
+#workbar small{display:block;color:#c0c5be;font-size:12px;letter-spacing:2px}
+#elapsed{display:block;color:var(--g);font:700 clamp(38px,11vw,52px)/1.05 Track,system-ui;font-variant-numeric:tabular-nums}
+#pauseAll{font-size:15px;padding:0 18px;min-height:46px;border-radius:24px;background:#282d26;color:var(--g);border:1px solid #546035}
+.session .warming .tag,.session .warming .big{color:#ffc06a}
+main.inTraining{display:flex;flex-direction:column;height:100vh;height:100dvh;padding-bottom:env(safe-area-inset-bottom);overflow:hidden}
+.inTraining>header,.inTraining #workbar,.inTraining #mode{flex:none}
+.inTraining footer{display:none}
+.inTraining #mode{position:static;transform:none;order:5;padding:8px 0 10px;background:none}
+.inTraining #mode #list{min-height:46px}
+.inTraining .trainingViewport{overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;min-height:0;flex:1}
+.inTraining #workbar{margin-bottom:0}
+.inTraining .session{margin-top:10px}
+.session article h1{font-size:30px;line-height:1.2;margin:8px 0}
+.session article .big{font-size:40px;line-height:1.2;min-height:48px}
+.session article .big small{font:500 15px system-ui}
+.session .big .load{font:500 18px system-ui;vertical-align:middle}
+.session article .steps{gap:5px;margin-top:12px}
+.session article .steps button{min-width:44px;min-height:43px;padding:3px 1px;font-size:14px;white-space:nowrap;opacity:1;line-height:1.15}
+.session article .steps button:not(.checked){color:var(--g);background:#292e25}
+.session article .steps button.warmStage{color:#ffc06a;background:#382c1d}
+.session article .steps button.doneWarm{color:#241805;background:#ffc06a}
+.session article .steps button[aria-current]{box-shadow:inset 0 0 0 2px currentColor;font-weight:750}
+.session .controls{position:sticky;bottom:0;z-index:1;background:#0d0f10;margin:0;padding:12px 0}
+.session .bar{margin:5px 0}
+.session article{margin-top:6px;padding:16px 12px}
+.session .timer{margin-bottom:6px}
+@media(max-height:710px){
+  main.inTraining{padding-top:6px}
+  .inTraining #workbar{padding:4px 0}
+  .inTraining #elapsed{font-size:32px}
+  .inTraining #workbar small{font-size:11px}
+  .inTraining .session{margin-top:4px}
+  .session .bar{margin:1px 0}
+  .session article{padding:9px 8px;margin-top:2px}
+  .session article h1{margin:3px 0}
+  .session article .steps{margin-top:6px}
+  .session .controls{padding:7px 0}
+  .session .controls button{min-height:46px}
+  .session .timer{padding:6px 10px}
+  .session .timer .num{font-size:30px}
+  .session .timer select{padding:5px}
+  .inTraining #mode{padding:5px 0 6px}
+}
+@media(max-width:365px){
+  .session article .steps{gap:4px}
+  .session article .steps button{font-size:12px}
+}
+.session:has(.warming) .controls .lime{background:#ffc06a;color:#211607}
